@@ -1,0 +1,107 @@
+# SPICY JERSEY — Generative Engine Optimization Map
+
+> SPICY JERSEY is a football jersey retail brand with a bold, energetic name suggesting heat, passion, and intensity. The brand revolves around football culture and sports apparel, with a name that hints at a fiery, exciting personality — potentially appealing to die-hard football fans who want more than just a shirt, but a statement piece.
+
+---
+
+## Pages
+
+### בית
+https://spicy-jersey-3daf0d7e.zappy5.app
+חנות החולצות הכי לוהטת לכדורגל. חולצת כדורגל עם הדפסת שם ומספר בהתאמה אישית שתהפוך כל אוהד לכוכב. היכנסו עכשיו לעיצוב משלכם!
+
+### אודות
+https://spicy-jersey-3daf0d7e.zappy5.app/about
+גלו את הסיפור של SPICY JERSEY, מותג שמתלבש על תרבות הכדורגל. אנחנו הופכים מתנה לאוהד כדורגל להצהרה בוערת עם חולצות שלא רואות בכל מגרש.
+
+### תרבות מעריצים
+https://spicy-jersey-3daf0d7e.zappy5.app/fan-culture
+הפודקאסט, הכתבות והסיפורים שמזינים את האש. תרבות מעריצים אמיתית, טיפים לעיצוב חולצת כדורגל עם הדפסת שם ומספר, ומתנה לאוהד כדורגל שתופסת את הרוח.
+
+### צור קשר
+https://spicy-jersey-3daf0d7e.zappy5.app/contact
+יש לכם שאלה על מתנה לאוהד כדורגל או רוצים חולצת כדורגל עם הדפסת שם ומספר ייחודית? דברו איתנו! הצוות שלנו כאן כדי להבעיר את החוויה שלכם.
+
+### Products
+https://spicy-jersey-3daf0d7e.zappy5.app/products
+המוצרים שלנו - SPICY JERSEY
+
+### Cart
+https://spicy-jersey-3daf0d7e.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://spicy-jersey-3daf0d7e.zappy5.app/checkout
+תשלום
+
+### Login
+https://spicy-jersey-3daf0d7e.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://spicy-jersey-3daf0d7e.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://spicy-jersey-3daf0d7e.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://spicy-jersey-3daf0d7e.zappy5.app/product/:slug
+פרטי המוצר - SPICY JERSEY
+
+### Category
+https://spicy-jersey-3daf0d7e.zappy5.app/category/:slug
+מוצרים - SPICY JERSEY
+
+### תודה שפניתם | SPICY JERSEY
+https://spicy-jersey-3daf0d7e.zappy5.app/thank-you
+SPICY JERSEY - תודה שפניתם | SPICY JERSEY
+
+## Legal & Policy
+
+### Privacy Policy
+https://spicy-jersey-3daf0d7e.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://spicy-jersey-3daf0d7e.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://spicy-jersey-3daf0d7e.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About SPICY JERSEY
+SPICY JERSEY is a football jersey retail brand with a bold, energetic name suggesting heat, passion, and intensity. The brand revolves around football culture and sports apparel, with a name that hints at a fiery, exciting personality — potentially appealing to die-hard football fans who want more than just a shirt, but a statement piece.
+
+## Services/Products
+- חולצות כדורגל
+
+## Target Audience
+- אוהדי כדורגל צעירים
+- אספני ספורט
+- קונים מתנות לחברים ומשפחה
+
+## Industry
+Sports Apparel E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://spicy-jersey-3daf0d7e.zappy5.app/sitemap.xml
+- Robots: https://spicy-jersey-3daf0d7e.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://spicy-jersey-3daf0d7e.zappy5.app/llms-full.txt
+- Products (JSON): https://spicy-jersey-3daf0d7e.zappy5.app/products.json
+- Products (Google Merchant RSS): https://spicy-jersey-3daf0d7e.zappy5.app/product-feed.xml
