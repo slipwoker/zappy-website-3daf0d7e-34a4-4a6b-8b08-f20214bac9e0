@@ -2,13 +2,13 @@
 
 SPICY JERSEY is a football jersey retail brand with a bold, energetic name suggesting heat, passion, and intensity. The brand revolves around football culture and sports apparel, with a name that hints at a fiery, exciting personality — potentially appealing to die-hard football fans who want more than just a shirt, but a statement piece.
 
-Source: https://spicy-jersey-3daf0d7e.zappy5.app
+Source: https://example.com
 
 ---
 
 ## הלבישו את התשוקה: מתנה לאוהד כדורגל — SPICY JERSEY
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app
+URL: https://example.com
 Description: חנות החולצות הכי לוהטת לכדורגל. חולצת כדורגל עם הדפסת שם ומספר בהתאמה אישית שתהפוך כל אוהד לכוכב. היכנסו עכשיו לעיצוב משלכם!
 
 הלבישו את התשוקה: מתנה לאוהד כדורגל — SPICY JERSEY
@@ -527,7 +527,7 @@ SPICY JERSEY מביאה את האנרגיה של יציעי הכדורגל אל 
 
 ## הסיפור מאחורי האש — אודות SPICY JERSEY
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/about
+URL: https://example.com/about
 Description: גלו את הסיפור של SPICY JERSEY, מותג שמתלבש על תרבות הכדורגל. אנחנו הופכים מתנה לאוהד כדורגל להצהרה בוערת עם חולצות שלא רואות בכל מגרש.
 
 הסיפור מאחורי האש — אודות SPICY JERSEY
@@ -926,7 +926,7 @@ K+
 
 ## מעבר ליציע: תרבות מעריצים לוהטת — SPICY JERSEY
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/fan-culture
+URL: https://example.com/fan-culture
 Description: הפודקאסט, הכתבות והסיפורים שמזינים את האש. תרבות מעריצים אמיתית, טיפים לעיצוב חולצת כדורגל עם הדפסת שם ומספר, ומתנה לאוהד כדורגל שתופסת את הרוח.
 
 מעבר ליציע: תרבות מעריצים לוהטת — SPICY JERSEY
@@ -1484,7 +1484,7 @@ Description: הפודקאסט, הכתבות והסיפורים שמזינים א
 
 ## תדליקו איתנו קשר — צור קשר SPICY JERSEY
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש לכם שאלה על מתנה לאוהד כדורגל או רוצים חולצת כדורגל עם הדפסת שם ומספר ייחודית? דברו איתנו! הצוות שלנו כאן כדי להבעיר את החוויה שלכם.
 
 תדליקו איתנו קשר — צור קשר SPICY JERSEY
@@ -1844,7 +1844,7 @@ SPICY JERSEY נולדה מאהבה אמיתית לכדורגל ולתרבות ה
 
 ## מוצרים
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - SPICY JERSEY
 
 מוצרים - SPICY JERSEY
@@ -2100,7 +2100,7 @@ Description: המוצרים שלנו - SPICY JERSEY
 
 ## עגלת קניות
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - SPICY JERSEY
@@ -2332,7 +2332,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - SPICY JERSEY
@@ -2750,7 +2750,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - SPICY JERSEY
@@ -2989,7 +2989,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - SPICY JERSEY
@@ -3383,7 +3383,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - SPICY JERSEY
@@ -3639,7 +3639,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - SPICY JERSEY
@@ -3924,7 +3924,7 @@ SPICY JERSEY מחויבת לשביעות רצון לקוחותיה. מדיניו
 
 ## פרטי המוצר
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - SPICY JERSEY
 
 פרטי המוצר - SPICY JERSEY
@@ -4158,7 +4158,7 @@ Description: פרטי המוצר - SPICY JERSEY
 
 ## מוצרים
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - SPICY JERSEY
 
 מוצרים - SPICY JERSEY
@@ -4416,7 +4416,7 @@ Description: מוצרים - SPICY JERSEY
 
 ## מדיניות פרטיות
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4692,7 +4692,7 @@ SPICY JERSEY ("החברה", "אנו", "שלנו") מחויבת להגן על פ�
 
 ## הצהרת נגישות
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4977,7 +4977,7 @@ SPICY JERSEY מחויבת להנגיש את השירותים לכלל הציבו
 
 ## תנאי שימוש
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5281,7 +5281,7 @@ SPICY JERSEY מספקת Sports Apparel E-commerce דרך האתר. השירות�
 
 ## תודה שפניתם | SPICY JERSEY
 
-URL: https://spicy-jersey-3daf0d7e.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: SPICY JERSEY - תודה שפניתם | SPICY JERSEY
 
 תודה שפניתם | SPICY JERSEY
